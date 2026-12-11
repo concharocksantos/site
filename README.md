@@ -1,34 +1,9 @@
-# Concha Rock Santos — Portal Oficial e CMS
+# Concha Rock Santos
 
-Aplicação monolítica em **PHP / Laravel**, **Blade**, **HTML5**, **CSS3**, **JavaScript vanilla** e **SQLite** (sem Node.js, npm, Vite ou React), desenvolvida conforme o [PRD_Concha_Rock_Santos_PHP_v2.md](PRD_Concha_Rock_Santos_PHP_v2.md).
+Site público do festival. A página no ar é a versão estática em HTML, com a logo e as marcas de apoio do site oficial.
 
-## Requisitos
-- PHP 8.2+ (`pdo_sqlite`, `sqlite3`, `gd`, `mbstring`, `openssl`, `fileinfo`)
-- Composer
+O portal em Laravel continua no computador de desenvolvimento. O GitHub Pages não executa PHP, então o formulário de contato desta versão não envia mensagem.
 
-## Instalação Local
-```sh
-composer install
-cp .env.example .env
-php artisan key:generate
-php artisan migrate --seed
-php artisan storage:link
-php artisan serve
-```
+## Publicação
 
-## Acesso Administrativo
-- **URL:** `/admin`
-- **E-mail inicial (seeder):** `admin@concharock.com.br`
-- **Senha inicial:** `ConchaRock@2026` (altere após o primeiro login ou defina `ADMIN_INITIAL_PASSWORD` no `.env`).
-
-## Testes
-```sh
-php artisan test
-```
-
-## Documentação
-- [Plano de Implementação](docs/implementation-plan.md)
-- [Arquitetura Técnica](docs/architecture.md)
-- [Inventário de Conteúdo](docs/content-inventory.md)
-- [Backlog e Critérios de Aceite](docs/backlog.md)
-- [Deploy e Backup SQLite](docs/deploy-and-backup.md)
+O GitHub Pages deste repositório serve a raiz da branch `main`. O arquivo `.nojekyll` impede o Jekyll de substituir o `index.html` pelo README.
