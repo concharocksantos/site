@@ -110,11 +110,18 @@
 .hero {
   position: relative;
   isolation: isolate;
-  padding: 3.25rem 0 3.5rem;
-  background:
-    radial-gradient(900px 420px at 85% 15%, rgba(201, 44, 50, 0.42), transparent 62%),
-    radial-gradient(640px 360px at 8% 90%, rgba(201, 44, 50, 0.16), transparent 60%),
-    linear-gradient(180deg, #171717 0%, #0d0d0d 100%);
+  min-height: min(78vh, 760px);
+  padding: 4.5rem 0 4.75rem;
+  background-color: #0d0d0d;
+  background-image:
+    radial-gradient(900px 420px at 85% 15%, rgba(201, 44, 50, 0.5), transparent 62%),
+    radial-gradient(640px 360px at 8% 90%, rgba(201, 44, 50, 0.28), transparent 60%),
+    linear-gradient(100deg, rgba(16, 16, 16, 0.9) 0%, rgba(16, 16, 16, 0.66) 48%, rgba(16, 16, 16, 0.34) 100%),
+    linear-gradient(180deg, rgba(16, 16, 16, 0.18) 0%, rgba(13, 13, 13, 0.62) 100%),
+    url("../img/concha-ao-vivo.jpg");
+  background-repeat: no-repeat;
+  background-size: auto, auto, auto, auto, cover;
+  background-position: center, center, center, center, center 38%;
   border-bottom: 1px solid var(--border-subtle);
   overflow: hidden;
 }
@@ -159,6 +166,7 @@
   text-transform: uppercase;
   margin: 0 0 1rem;
   letter-spacing: 0.015em;
+  text-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
 }
 
 .hero-subtitle {
